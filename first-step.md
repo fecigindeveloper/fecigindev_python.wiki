@@ -1,0 +1,1 @@
+membangun kecerdasan buatan untuk membuat data jadi informasi
